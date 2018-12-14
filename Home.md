@@ -1,1 +1,1 @@
-##Welcome to the Dobidof wiki!
+Welcome to the Dobidof wiki!
